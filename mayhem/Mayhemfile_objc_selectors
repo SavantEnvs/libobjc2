@@ -1,0 +1,11 @@
+project: savantenvs/libobjc2
+target: objc_selectors
+
+cmds:
+  - cmd: /mayhem/objc_selectors
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/objc_selectors/testsuite

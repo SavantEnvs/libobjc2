@@ -1,0 +1,7 @@
+project: savantenvs/libobjc2
+target: objc_type_encoding
+
+cmds:
+  - cmd: /mayhem/objc_type_encoding
+    libfuzzer: true
+    timeout: 5

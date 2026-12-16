@@ -1,0 +1,7 @@
+project: savantenvs/libobjc2
+target: objc_properties
+
+cmds:
+  - cmd: /mayhem/objc_properties
+    libfuzzer: true
+    timeout: 5

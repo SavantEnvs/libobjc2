@@ -1,0 +1,7 @@
+project: savantenvs/libobjc2
+target: objc_runtime_ops
+
+cmds:
+  - cmd: /mayhem/objc_runtime_ops
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,32 @@
+type c size=1 align=1 skip=1
+type i size=4 align=4 skip=1
+type q size=8 align=8 skip=1
+type d size=8 align=8 skip=1
+type D size=16 align=16 skip=1
+type @ size=8 align=8 skip=1
+type ^v size=8 align=8 skip=2
+type {P=id} size=16 align=8 skip=6
+type (U=cq) size=8 align=8 skip=6
+type [4s] size=8 align=2 skip=4
+type {S="a"c"b"{T=sq}} size=16 align=8 skip=17
+type {?=b0I3b3I5} size=4 align=4 skip=12
+type jf size=8 align=4 skip=2
+type r* size=8 align=8 skip=2
+layout off=0 align=1 type=c
+layout off=4 align=4 type=i
+layout off=8 align=8 type=d
+sel name=oracle:with: equal=1 type=v32@0:8i16d24
+sel types=1
+ivar=1
+method=1
+property=1
+lookup=1 super=OracleRoot
+method args=4 ret=v arg3=d responds=0
+property attrs=Ti,N,Vx V=x count=3
+  T=i
+  N=
+  V=x
+protocol props=1 name=y
+conforms=1
+enumerated=2
+disposed=1
